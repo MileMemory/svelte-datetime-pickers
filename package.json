@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "svelte-datetimerange-picker monorepo",
   "author": {
-    "name": "Adhi Ravishankar",
-    "email": "adhiravishankar@gmail.com"
+    "name": "MileMemory",
+    "email": "milememoryco@gmail.com"
   },
   "workspaces": [
     "packages/svelte-date-utils",

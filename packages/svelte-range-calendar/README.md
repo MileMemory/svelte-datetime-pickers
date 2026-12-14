@@ -25,7 +25,7 @@ Requires Svelte 5 or later.
 <Calendar onChange={(nextValue) => (value = nextValue)} selectRange {value} />
 ```
 
-The adapter is required and comes from Svelte context. Call `provideDateAdapter(adapter)` in this component or an ancestor before rendering `Calendar`; without it, the calendar throws an error. The adapter determines the date object type accepted by `value` and returned by `onChange`. `AdapterDate` uses native `Date`; date-fns, Luxon and `@internationalized/date` adapters are exported from `svelte-date-utils/date-fns`, `svelte-date-utils/luxon` and `svelte-date-utils/internationalized`.
+The adapter is required and comes from Svelte context. Call `provideDateAdapter(adapter)` in this component or an ancestor before rendering `Calendar`; without it, the calendar throws an error. The adapter determines the date object type accepted by `value` and returned by `onChange`. `AdapterDate` uses native `Date`; date-fns, Day.js, Luxon and `@internationalized/date` adapters are exported from `svelte-date-utils/date-fns`, `svelte-date-utils/dayjs`, `svelte-date-utils/luxon` and `svelte-date-utils/internationalized`.
 
 Styles are imported automatically. Elements use BEM class names starting with `svelte-calendar`.
 

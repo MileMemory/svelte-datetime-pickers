@@ -1,6 +1,6 @@
 {
   "name": "svelte-analog-clock",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "An analog clock for your Svelte app.",
   "keywords": [
     "analog-clock",
@@ -10,8 +10,8 @@
   ],
   "license": "MIT",
   "author": {
-    "name": "Adhi Ravishankar",
-    "email": "adhiravishankar@gmail.com"
+    "name": "MileMemory",
+    "email": "milememoryco@gmail.com"
   },
   "files": [
     "dist/**/*",

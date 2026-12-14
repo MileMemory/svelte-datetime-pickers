@@ -5,8 +5,8 @@
   "description": "A sample page for svelte-datetimerange-picker.",
   "license": "MIT",
   "author": {
-    "name": "Adhi Ravishankar",
-    "email": "adhiravishankar@gmail.com"
+    "name": "MileMemory",
+    "email": "milememoryco@gmail.com"
   },
   "type": "module",
   "scripts": {

@@ -25,7 +25,7 @@ Requires Svelte 5 or later. It installs `svelte-date-input` as a dependency.
 <DateTimeInput name="datetime" onChange={(nextValue) => (value = nextValue)} {value} />
 ```
 
-The adapter is required and comes from Svelte context. Call `provideDateAdapter(adapter)` in this component or an ancestor before rendering `DateTimeInput`; without it, the input throws an error. The adapter determines the date object type accepted by `value` and returned by `onChange`. `AdapterDate` uses native `Date`; date-fns, Luxon and `@internationalized/date` adapters are exported from `svelte-date-utils/date-fns`, `svelte-date-utils/luxon` and `svelte-date-utils/internationalized`.
+The adapter is required and comes from Svelte context. Call `provideDateAdapter(adapter)` in this component or an ancestor before rendering `DateTimeInput`; without it, the input throws an error. The adapter determines the date object type accepted by `value` and returned by `onChange`. `AdapterDate` uses native `Date`; date-fns, Day.js, Luxon and `@internationalized/date` adapters are exported from `svelte-date-utils/date-fns`, `svelte-date-utils/dayjs`, `svelte-date-utils/luxon` and `svelte-date-utils/internationalized`.
 
 The component renders a native `<input type="datetime-local">` (hidden, used for form submission and validation) and one field per format token.
 

@@ -1,6 +1,6 @@
 {
   "name": "svelte-datetime-input",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Segmented datetime input fields for your Svelte app.",
   "keywords": [
     "date",
@@ -12,8 +12,8 @@
   ],
   "license": "MIT",
   "author": {
-    "name": "Adhi Ravishankar",
-    "email": "adhiravishankar@gmail.com"
+    "name": "MileMemory",
+    "email": "milememoryco@gmail.com"
   },
   "files": [
     "dist/**/*",
@@ -51,7 +51,7 @@
     "watch": "svelte-package --input src --output dist --watch"
   },
   "dependencies": {
-    "svelte-date-input": "^0.5.0"
+    "svelte-date-input": "^0.5.1"
   },
   "devDependencies": {
     "@sveltejs/package": "^3.0.1",

@@ -1,6 +1,6 @@
 {
   "name": "svelte-fit-action",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Svelte actions that keep popups inside the viewport (fit) and render them elsewhere in the DOM (portal).",
   "keywords": [
     "fit",
@@ -11,8 +11,8 @@
   ],
   "license": "MIT",
   "author": {
-    "name": "Adhi Ravishankar",
-    "email": "adhiravishankar@gmail.com"
+    "name": "MileMemory",
+    "email": "milememoryco@gmail.com"
   },
   "files": [
     "dist/**/*",

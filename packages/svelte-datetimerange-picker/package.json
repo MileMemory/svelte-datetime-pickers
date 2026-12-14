@@ -1,6 +1,6 @@
 {
   "name": "svelte-datetimerange-picker",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "A datetime range picker for your Svelte app.",
   "keywords": [
     "calendar",
@@ -16,8 +16,8 @@
   ],
   "license": "MIT",
   "author": {
-    "name": "Adhi Ravishankar",
-    "email": "adhiravishankar@gmail.com"
+    "name": "MileMemory",
+    "email": "milememoryco@gmail.com"
   },
   "files": [
     "dist/**/*",
@@ -55,10 +55,10 @@
     "watch": "svelte-package --input src --output dist --watch"
   },
   "dependencies": {
-    "svelte-analog-clock": "^0.5.0",
-    "svelte-datetime-input": "^0.5.0",
-    "svelte-fit-action": "^0.5.0",
-    "svelte-range-calendar": "^0.5.0"
+    "svelte-analog-clock": "^0.5.1",
+    "svelte-datetime-input": "^0.5.1",
+    "svelte-fit-action": "^0.5.1",
+    "svelte-range-calendar": "^0.5.1"
   },
   "devDependencies": {
     "@sveltejs/package": "^3.0.1",
